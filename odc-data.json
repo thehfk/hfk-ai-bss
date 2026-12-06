@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 06:20",
+ "updated_at": "2026-12-07 06:20",
  "coupon_in_quota": "welcomebackodc",
  "coupon_addon": "welcomebackodc27",
  "discount_amount": 270000,
@@ -865,6 +865,37 @@
     "2027 봄",
     "2027 여름",
     "2027 가을"
+   ]
+  },
+  {
+   "k": "057959096af594b8890a917a8bc0259615feb01479a58775df6b09b0339b1dd7",
+   "k4": "6f9e5ea96fdf343da4b6201f7fb37f01fd6a39ab2af43348d70c23cb95d7a767",
+   "plan_short": "관계",
+   "period_label": "2026 겨울 - 2027 가을",
+   "quota": 0,
+   "used": [],
+   "used_count": 0,
+   "remaining": 0,
+   "available_seasons": [
+    "2027 봄",
+    "2027 여름",
+    "2027 가을"
+   ]
+  },
+  {
+   "k": "b3f3bd363d9b6543b5dcd4768fe34aeca74bd481565e66fc063b54772c7d8d7a",
+   "k4": "89dd56c214ef8aeb9308ae675584714d80623d9b32c3ac782b1e0eedc0a307d9",
+   "plan_short": "관계",
+   "period_label": "2027 봄 - 2027 겨울",
+   "quota": 0,
+   "used": [],
+   "used_count": 0,
+   "remaining": 0,
+   "available_seasons": [
+    "2027 봄",
+    "2027 여름",
+    "2027 가을",
+    "2027 겨울"
    ]
   }
  ]
