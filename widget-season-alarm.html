@@ -132,11 +132,12 @@
 (function () {
   if (!/[?&]embed=1/.test(location.search)) return;
   document.documentElement.classList.add('hfk-embed');
-  var last = 0;
+  var last = 0, n = 0;
   function tell() {
     var r = document.body.getBoundingClientRect(), cs = getComputedStyle(document.body);
     var h = Math.ceil(r.height + (parseFloat(cs.marginTop) || 0) + (parseFloat(cs.marginBottom) || 0));
-    if (h && Math.abs(h - last) > 1) { last = h; parent.postMessage({ hfkEmbedHeight: h }, '*'); }
+    // 처음 15초는 바뀌지 않아도 다시 보낸다: 아임웹이 받을 준비를 하기 전에 첫 신호가 가면 칸이 819px 에 머문다(휴대폰)
+    if (h && (Math.abs(h - last) > 1 || n++ < 15)) { last = h; parent.postMessage({ hfkEmbedHeight: h }, '*'); }
   }
   new ResizeObserver(tell).observe(document.body);
   addEventListener('load', tell); addEventListener('resize', tell);
