@@ -42,8 +42,8 @@
   .hfk-profile-form { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
   .hfk-field { flex: 1 1 220px; min-width: 180px; }
   .hfk-field label { display: block; font-size: 15px; font-weight: 600; color: #441a15; letter-spacing: 0.3px; margin: 0 0 6px 4px; }
-  .hfk-field select { width: 100%; padding: 12px 24px; background: transparent; border: 1px solid #ddcfbf; border-radius: 999px; font-size: 15px; font-weight: 500; font-family: inherit; color: #441a15; appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'><path fill='%23441a15' d='M5 6L0 0h10z'/></svg>"); background-repeat: no-repeat; background-position: right 18px center; padding-right: 36px; cursor: pointer; }
-  .hfk-field select:hover { background-color: #f0eae2; }
+  .hfk-field select { width: 100%; padding: 12px 24px; background-color: #f0eae2; border: 1px solid #ddcfbf; border-radius: 999px; font-size: 15px; font-weight: 500; font-family: inherit; color: #441a15; appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'><path fill='%23441a15' d='M5 6L0 0h10z'/></svg>"); background-repeat: no-repeat; background-position: right 18px center; padding-right: 36px; cursor: pointer; }
+  .hfk-field select:hover { background-color: #e1dac9; }
   .hfk-field select:focus { outline: none; border-color: #980000; color: #980000; }
   .hfk-profile-actions { flex: 0 0 auto; padding-top: 22px; }
 
@@ -74,8 +74,8 @@
   /* 솔리드 버튼은 이 위젯의 최상위 CTA 하나만 (§5.5 ③) */
   .hfk-btn-primary { background: #ddcfbf; color: #2d2523; border: 1px solid #ddcfbf; padding: 14px 36px; border-radius: 9999px; font-size: 15px; font-weight: 600; line-height: 1.4; }
   .hfk-btn-primary:hover { background: #ceb9a4; border-color: #ceb9a4; }
-  .hfk-btn-secondary { background: transparent; color: #441a15; border: 1px solid #ddcfbf; padding: 14px 36px; border-radius: 9999px; font-size: 15px; font-weight: 600; line-height: 1.4; }
-  .hfk-btn-secondary:hover { background: #f0eae2; }
+  .hfk-btn-secondary { background: #f0eae2; color: #441a15; border: 1px solid #f0eae2; padding: 14px 36px; border-radius: 9999px; font-size: 15px; font-weight: 600; line-height: 1.4; }
+  .hfk-btn-secondary:hover { background: #e1dac9; border-color: #e1dac9; }
   .hfk-privacy-note { font-size: 13px; line-height: 1.6; color: #441a15; margin: 8px 0 0 0; }
 
   /* 보조 진입 (트랙 흐름 열기) */
@@ -99,9 +99,9 @@
   .hfk-target-label { font-size: 13px; font-weight: 700; color: #980000; letter-spacing: 0.05em; margin: 0 0 4px 0; }
   .hfk-target-text { font-size: 15px; line-height: 1.8; color: #2d2523; margin: 0; white-space: pre-line; }
   /* 버튼 위계는 보더 색으로 (§2·§5.5). 이 위젯의 .hfk-btn-primary 는 연한 베이지 채움(2026-12-10): 빨간 채움은 등록 페이지 띠배너 버튼 하나만 */
-  .hfk-rec a.hfk-link { display: inline-block; padding: 14px 36px !important; background: transparent !important; border: 1px solid #980000 !important; color: #980000 !important; text-decoration: none !important; border-radius: 9999px !important; font-size: 15px !important; font-weight: 600 !important; line-height: 1.4 !important; }
-  .hfk-rec a.hfk-link:hover { background: #f0eae2 !important; }
-  .hfk-rec a.hfk-link.hfk-disabled { background: transparent !important; border: 1px solid #ddcfbf !important; color: #441a15 !important; pointer-events: none; cursor: default; }
+  .hfk-rec a.hfk-link { display: inline-block; padding: 14px 36px !important; background: #ddcfbf !important; border: 1px solid #ddcfbf !important; color: #2d2523 !important; text-decoration: none !important; border-radius: 9999px !important; font-size: 15px !important; font-weight: 600 !important; line-height: 1.4 !important; }
+  .hfk-rec a.hfk-link:hover { background: #ceb9a4 !important; border-color: #ceb9a4 !important; }
+  .hfk-rec a.hfk-link.hfk-disabled { background: none !important; border: 0 !important; padding-left: 0 !important; padding-right: 0 !important; color: #441a15 !important; pointer-events: none; cursor: default; }
 
   /* 준비 중 푸터 */
   .hfk-pending-foot { margin-top: 28px; padding: 16px 20px; background: #f0eae2; border: 1px solid #ddcfbf; border-radius: 8px; font-size: 14px; line-height: 1.75; color: #441a15; }
