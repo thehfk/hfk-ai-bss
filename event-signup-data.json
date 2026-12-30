@@ -268,7 +268,8 @@
       "cost": "무료",
       "date": "2026-12-30",
       "deadline": "12월 29일 (화) 23:59",
-      "result_date": ""
+      "result_date": "",
+      "archived": true
     },
     {
       "name": "2027 트렌드 공유회",
